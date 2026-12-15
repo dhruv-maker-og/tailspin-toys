@@ -24,7 +24,15 @@
     "typecheck": "tsgo --noEmit -p tsconfig.tsgo.json",
     "typecheck:astro": "astro sync && astro check",
     "typecheck:all": "npm run typecheck && npm run typecheck:astro",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "check": "npm run lint && npm run test:unit && npm run typecheck",
+    "lab:guardrail:seed": "node scripts/seed-guardrail-demo.mjs",
+    "lab:instructions:seed": "node scripts/seed-instructions-comparison.mjs",
+    "lab:instructions:restore": "node scripts/restore-lean-instructions.mjs",
+    "lab:ci:seed": "node scripts/seed-ci-failure.mjs",
+    "lab:ci:restore": "node scripts/restore-ci-fix.mjs",
+    "verify:hooks": "node scripts/verify-hooks.mjs",
+    "verify:workshop": "node scripts/verify-workshop.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

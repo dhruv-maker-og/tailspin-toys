@@ -1,0 +1,1 @@
+Update workshop/outputs/rating-contract-note.md to explain how Tailspin displays 3.5 and 4.75 ratings. Do not change application behavior. Run the smallest relevant validation.

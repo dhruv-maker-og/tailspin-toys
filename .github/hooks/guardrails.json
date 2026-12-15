@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "matcher": "bash|powershell|view|edit|create|grep|glob|run_program|apply_patch|str_replace_editor",
+        "command": "node .github/hooks/scripts/guard-sensitive-reads.mjs",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "matcher": "edit|create|apply_patch|str_replace_editor",
+        "command": "node .github/hooks/scripts/verify-after-edit.mjs",
+        "timeoutSec": 60
+      }
+    ],
+    "postToolUseFailure": [
+      {
+        "type": "command",
+        "command": "node .github/hooks/scripts/verify-after-edit.mjs",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

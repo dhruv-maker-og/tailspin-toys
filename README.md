@@ -91,6 +91,16 @@ npm run typecheck:all    # both of the above
 > [!NOTE]
 > The native compiler is used only for type checking (`--noEmit`); the site is still built by `astro build` (Vite/esbuild). The classic `typescript` package stays on v6 until `typescript-eslint` and `@astrojs/check` support the native API (~TS 7.1); a Dependabot `ignore` in `.github/dependabot.yml` holds the classic `typescript@7` bump until then.
 
+## Verified-agent workshop
+
+The 100-minute customer workshop materials live in [`workshop/`](./workshop/). The sample exercises use this existing Astro application, its Vitest and Playwright checks, repository hooks, and the current GitHub Actions workflow.
+
+```bash
+npm run verify:workshop
+```
+
+The command validates the agenda and lab structure, hooks, deterministic failure/restoration fixtures, official source coverage, and the normal code-quality gates. See [`workshop/validation.md`](./workshop/validation.md) for phase checks and troubleshooting.
+
 ## License 
 
 This project is licensed under the terms of the MIT open source license. Please refer to the [LICENSE](./LICENSE) for the full terms.
