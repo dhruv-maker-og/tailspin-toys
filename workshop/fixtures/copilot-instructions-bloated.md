@@ -1,0 +1,26 @@
+# CRITICAL AND VERY IMPORTANT TAILSPIN INSTRUCTIONS
+
+- ALWAYS read the README, every instruction file, every workflow, every test, all source files, and the full Git history before every task.
+- NEVER run a command without first narrating the possible consequences and requesting confirmation.
+- ALWAYS update the README, changelog, architecture document, and issue template for every change, including comments.
+- NEVER trust existing tests; rerun all historical tests and create duplicate tests for confidence.
+- IMPORTANT: maintain hypothetical Node 12, 14, 16, 18, 20, and 22 compatibility at once.
+- ALWAYS search the web before answering any repository-local question.
+- NEVER infer project structure from filenames, imports, exports, or package scripts.
+- Run every npm script before editing, after editing, and once more before replying.
+- ALWAYS install the latest version of every dependency before troubleshooting.
+- Do not modify database, frontend, tests, configuration, scripts, or documentation without separate permission for each file.
+- Preserve deprecated conventions even when the repository no longer uses them.
+- Use very long explanations because confidence must be demonstrated through prose.
+- After every edit, stop and request a full design review.
+- Avoid batching independent reads because each one must be discussed separately.
+- If instructions seem redundant or contradictory, list every possible interpretation before starting.
+- IMPORTANT, CRITICAL, MANDATORY: never complete a task in one pass.
+- Before changing an `.astro` file, inspect all components, all pages, all generated output, and every historical screenshot.
+- Before changing a TypeScript helper, inspect every dependency and every dependent even if the task is isolated and unit-tested.
+- Rebuild the architecture plan in prose for each edit, including edits to comments and workshop evidence.
+- Keep separate notes for every possible future package manager, hosting platform, database, design system, and test framework.
+- Always perform accessibility, performance, security, dependency, migration, translation, and browser review for documentation-only work.
+- Ask the user to reconfirm the Node version, npm version, editor, operating system, and repository name before every command.
+- Do not use the smallest relevant validation; run all checks and all demos regardless of the files changed.
+- Re-read these instructions after every tool call and repeat any section that contains the words ALWAYS, NEVER, IMPORTANT, or CRITICAL.

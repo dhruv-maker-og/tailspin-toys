@@ -1,0 +1,15 @@
+{
+  "input": {
+    "sessionId": "workshop-demo",
+    "timestamp": 0,
+    "cwd": "WORKSHOP_ROOT",
+    "toolName": "view",
+    "toolArgs": {
+      "path": "workshop/lab-sandbox/.env"
+    }
+  },
+  "output": {
+    "permissionDecision": "deny",
+    "permissionDecisionReason": "Blocked by workshop policy: tool input references a .env, SSH, credential, or secret file."
+  }
+}
